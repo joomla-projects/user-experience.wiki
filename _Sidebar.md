@@ -10,4 +10,4 @@
 
 [JUX Development Blog](https://developer.joomla.org/cms/user-experience.html)
 
-[Official Joomla Usage Stats](https://developer.joomla.org/about/stats.html)
+[Official Joomla Usage Statistics](https://developer.joomla.org/about/stats.html)
