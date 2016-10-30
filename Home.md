@@ -8,4 +8,6 @@ If you would like to join the JUX Working Group, please visit the JUX Volunteer 
 [JUX Working Group Volunteer Portal](https://volunteers.joomla.org/teams/user-experience-working-group)
 
 ## User Feedback
-The JUX appreciates and relies on user feedback, however this repository is not a forum for idea or suggestion submission. The [JUX Google Group](https://groups.google.com/forum/#!forum/joomla-user-experience) has been created for this purpose.
+The JUX appreciates and relies on user feedback, however this repository is not an open forum for suggestions or idea submissions. The [JUX Google Group](https://groups.google.com/forum/#!forum/joomla-user-experience) has been created for this purpose. 
+
+Questions regarding support, bugs and new feature requests should be directed to the official Joomla platform resources that exist for these purposes.
