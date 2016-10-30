@@ -4,6 +4,10 @@
 
 [JUX Google Group](https://groups.google.com/forum/#!forum/joomla-user-experience)
 
+[Joomla Issue Tracker](https://issues.joomla.org)
+
+[New Feature Requests](https://github.com/joomla/joomla-cms/labels/New%20Feature)
+
 [JUX Development Blog](https://developer.joomla.org/cms/user-experience.html)
 
 [Official Joomla Usage Stats](https://developer.joomla.org/about/stats.html)
