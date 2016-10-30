@@ -6,14 +6,13 @@ All contributors are required to follow the Code Of Conduct (COC) at all times. 
 ## Becoming A JUX Contributor
 We welcome all contributors in our team. We have established a process and a set of guidelines regarding JUX Team participation. We ask JUX Team Members to review this information fully before committing to any team project or task. 
 
-** Getting Started
-* Create a Joomla volunteer profile if you do not have one:
-<a href="https://www.google.com/url?q=https://volunteers.joomla.org/&amp;sa=D&amp;ust=1477873912499000&amp;usg=AFQjCNH4ljH1F3vsWP_BZOs97nDId8fKsA">Joomla Volunteer Portal</a>
+**Getting Started
+1 [Create a Joomla Volunteer Profile if you do not have one](https://www.google.com/url?q=https://volunteers.joomla.org/&amp;sa=D&amp;ust=1477873912499000&amp;usg=AFQjCNH4ljH1F3vsWP_BZOs97nDId8fKsA">Joomla Volunteer Portal)
 
-* Fill out the JUX Working Group Application:
+2 [Fill out the JUX Working Group Application](https://docs.google.com/a/netsensemedia.com/forms/d/e/1FAIpQLSejDIKIsMDICTX3qRVW-RG1fmSnExoqAEUxjij79dZhmKSLIA/viewform?c=0&w=1&usp=send_form)
 
-* Fill out the JUX Team Member Details Form. You do not need to wait for a response regarding your application before filling this out. This information helps us communicate with you and helps you get started in contributing to the team.
-<a href="https://www.google.com/url?q=http://goo.gl/forms/cuOI1L3Jpb&amp;sa=D&amp;ust=1477873912498000&amp;usg=AFQjCNF3x6uCyxRk-gZR2n6AfvSIndhzLA">Additional Team Member Details</a>
+3 [Fill out the JUX Team Member Details Form.] (https://www.google.com/url?q=http://goo.gl/forms/cuOI1L3Jpb&amp;sa=D&amp;ust=1477873912498000&amp;usg=AFQjCNF3x6uCyxRk-gZR2n6AfvSIndhzLA) You do not need to wait for a response regarding your application before filling this out. This information helps us communicate with you and helps you get started in contributing to the team.
+
 
 <a href="https://www.google.com/url?q=https://docs.google.com/document/d/1ikrGXDVp0DJA4N-GI3aRGD4N1QbOCHZyp_Q28MRU8Aw&amp;sa=D&amp;ust=1477873912497000&amp;usg=AFQjCNGsPUV6xAbaF08IDNHBt7lN0F11zw">Team Communication Channels and Guidelines</a>
 
