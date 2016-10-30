@@ -3,16 +3,16 @@ Welcome and thank you for your interest in the JUX Working group. These resource
 ## Becoming A JUX Contributor
 We welcome all contributors in our team. We have established a process and a set of guidelines regarding JUX Team participation. We ask JUX Team Members to review this information fully before committing to any team project or task. 
 
-**Getting Started with the JUX team**
+### Getting Started with the JUX team
 1.) [Create a Joomla Volunteer Profile if you do not have one](https://www.google.com/url?q=https://volunteers.joomla.org/&amp;sa=D&amp;ust=1477873912499000&amp;usg=AFQjCNH4ljH1F3vsWP_BZOs97nDId8fKsA">Joomla Volunteer Portal)
 
 2.) [Fill out the JUX Working Group Application](https://docs.google.com/a/netsensemedia.com/forms/d/e/1FAIpQLSejDIKIsMDICTX3qRVW-RG1fmSnExoqAEUxjij79dZhmKSLIA/viewform?c=0&w=1&usp=send_form)
 
 3.) [Fill out the JUX Team Member Details Form.] (https://www.google.com/url?q=http://goo.gl/forms/cuOI1L3Jpb&amp;sa=D&amp;ust=1477873912498000&amp;usg=AFQjCNF3x6uCyxRk-gZR2n6AfvSIndhzLA) You do not need to wait for a response regarding your application before filling this out. This information helps us communicate with you and helps you get started in contributing to the team.
 
-4.) **[JUX Code Of Conduct](https://www.google.com/url?q=https://docs.google.com/document/d/1-WfNwtC8A5080sFqEHehtqEa7m3ZbCEd4PAQyDihR-U/edit&amp;sa=D&amp;ust=1477873912492000&amp;usg=AFQjCNEQNQRh0OTYKAE6iodgwcEFzJbncQ)**
+## [JUX Code Of Conduct](https://www.google.com/url?q=https://docs.google.com/document/d/1-WfNwtC8A5080sFqEHehtqEa7m3ZbCEd4PAQyDihR-U/edit&amp;sa=D&amp;ust=1477873912492000&amp;usg=AFQjCNEQNQRh0OTYKAE6iodgwcEFzJbncQ)**
 	
-All contributors are required to follow the Code Of Conduct (COC) at all times. The JUX Team is committed to serving the Joomla community in alignment with all established Joomla Mission, Vision &amp; Values at all times. Our team is a reflection of the Joomla community and exemplifies the values and culture of our community.
+All contributors are required to follow the Code Of Conduct (COC) at all times. The JUX Team is committed to serving the Joomla community and our users in alignment with established Joomla Mission, Vision &amp; Values at all times. Our team is a reflection of the Joomla community and exemplifies the values and culture of our community.
 
 <a href="https://www.google.com/url?q=https://docs.google.com/document/d/1ikrGXDVp0DJA4N-GI3aRGD4N1QbOCHZyp_Q28MRU8Aw&amp;sa=D&amp;ust=1477873912497000&amp;usg=AFQjCNGsPUV6xAbaF08IDNHBt7lN0F11zw">Team Communication Channels and Guidelines</a>
 
