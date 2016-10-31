@@ -13,13 +13,13 @@ We welcome all contributors in our team. We have established a process and a set
 ## Team Member Information
 All contributors are required to understand and follow these guidelines at all times. The JUX Team is a reflection of the Joomla community and exemplifies the values and culture of our community.
 
-[JUX Mission Statement](https://www.google.com/url?q=https://docs.google.com/a/community.joomla.org/document/d/12kOSUCdJOHXXzMp-9orhFWehfNlODBiCm5WjX_PS0dg/&amp;sa=D&amp;ust=1477873912493000&amp;usg=AFQjCNHILI1lEsOzoSKI5Qpjyp7GMfLw1g)
+* [JUX Mission Statement](https://www.google.com/url?q=https://docs.google.com/a/community.joomla.org/document/d/12kOSUCdJOHXXzMp-9orhFWehfNlODBiCm5WjX_PS0dg/&amp;sa=D&amp;ust=1477873912493000&amp;usg=AFQjCNHILI1lEsOzoSKI5Qpjyp7GMfLw1g)
 
-[JUX Code Of Conduct](https://www.google.com/url?q=https://docs.google.com/document/d/1-WfNwtC8A5080sFqEHehtqEa7m3ZbCEd4PAQyDihR-U/edit&amp;sa=D&amp;ust=1477873912492000&amp;usg=AFQjCNEQNQRh0OTYKAE6iodgwcEFzJbncQ)
+* [JUX Code Of Conduct](https://www.google.com/url?q=https://docs.google.com/document/d/1-WfNwtC8A5080sFqEHehtqEa7m3ZbCEd4PAQyDihR-U/edit&amp;sa=D&amp;ust=1477873912492000&amp;usg=AFQjCNEQNQRh0OTYKAE6iodgwcEFzJbncQ)
 	
-*[JUX Team Member Responsibilities](https://www.google.com/url?q=https://docs.google.com/document/d/1n1OttHBJgBy6QzOR0eMKugOkul0x2qEUIWOQFTycQNY/&amp;sa=D&amp;ust=1477873912496000&amp;usg=AFQjCNESyxfLCeXMv02o8Nav9j-aPa4W4g)
+* [JUX Team Member Responsibilities](https://www.google.com/url?q=https://docs.google.com/document/d/1n1OttHBJgBy6QzOR0eMKugOkul0x2qEUIWOQFTycQNY/&amp;sa=D&amp;ust=1477873912496000&amp;usg=AFQjCNESyxfLCeXMv02o8Nav9j-aPa4W4g)
 
-*[Team Communication Channels and Guidelines](https://www.google.com/url?q=https://docs.google.com/document/d/1ikrGXDVp0DJA4N-GI3aRGD4N1QbOCHZyp_Q28MRU8Aw&amp;sa=D&amp;ust=1477873912497000&amp;usg=AFQjCNGsPUV6xAbaF08IDNHBt7lN0F11zw)
+* [Team Communication Channels and Guidelines](https://www.google.com/url?q=https://docs.google.com/document/d/1ikrGXDVp0DJA4N-GI3aRGD4N1QbOCHZyp_Q28MRU8Aw&amp;sa=D&amp;ust=1477873912497000&amp;usg=AFQjCNGsPUV6xAbaF08IDNHBt7lN0F11zw)
 
 ## Additional Information and Resources
 These articles written by JUX Team Leadership contain information about our team vision and goals, along with tips for getting started as a contributor and guidelines for appropriate community interactions. 
@@ -29,9 +29,9 @@ These articles written by JUX Team Leadership contain information about our team
 ## JUX Team Leadership
 JUX Team Leadership is committed to leading by example and our actions set the standard for all aspects of our team culture. We hold team leaders to a higher standard, and being a team leader is not everyone, but we are always looking for strong team leads to assist the community.
 
-*[JUX Team Leadership Commitment](https://www.google.com/url?q=https://docs.google.com/document/d/13erHsWqYGEPoxw6y3rTKpJVgZwxJjLNGW4LEhVIccpw/&amp;sa=D&amp;ust=1477873912500000&amp;usg=AFQjCNFIBwhjivTmbIL_v6fauwMI9hhvAA)
+* [JUX Team Leadership Commitment](https://www.google.com/url?q=https://docs.google.com/document/d/13erHsWqYGEPoxw6y3rTKpJVgZwxJjLNGW4LEhVIccpw/&amp;sa=D&amp;ust=1477873912500000&amp;usg=AFQjCNFIBwhjivTmbIL_v6fauwMI9hhvAA)
 
 ## Thank You
-We thank you for your involvement in the JUX Team. Your contributions are valuable to our community and we are here to help you get the most out of your time here. 
+We thank you for your time, interest and involvement in the JUX Team. Your contributions are valuable to our community and we are here to help you get the most out of your time. 
 
-If you have any questions or concerns regarding these guidelines, please do not hesitate to contact JUX Team Leadership. Thank you for taking the time to review this information and we look forward to working with you.
+If you have any questions or concerns regarding these guidelines or contributing to the JUX team, please do not hesitate to contact JUX Team Leadership. Thank you for taking the time to review this information and we look forward to working with you.
