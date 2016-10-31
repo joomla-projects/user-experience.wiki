@@ -10,7 +10,7 @@ We welcome all contributors in our team. We have established a process and a set
 
 * [Fill out the JUX Team Member Details Form] (https://www.google.com/url?q=http://goo.gl/forms/cuOI1L3Jpb&amp;sa=D&amp;ust=1477873912498000&amp;usg=AFQjCNF3x6uCyxRk-gZR2n6AfvSIndhzLA)
 
-*You do not need to wait for a response regarding your application before filling this out. This information helps us communicate with you and helps you get started contributing to the team.*
+*Please complete all 3 steps above. This information helps us communicate with you and helps you get started contributing to the team.*
 
 ## Team Member Information
 All contributors are required to understand and follow these guidelines at all times. The JUX Team is a reflection of the Joomla community and exemplifies the values and culture of our community.
