@@ -1,9 +1,12 @@
 Team Lead
 ----------
 Define team roles, goals and benchmarks
-Identify and manage team members & resources
+Manage team members, projects & resources
 Organize and communicate tasks 
-Ensure task and project completion
-Develop and communicate team strategies within official project guidelines
+Develop team strategies
 Quality assurance and team evaluations 
 Community reporting of team progress
+
+Coordinate & share responsibilities of team lead.
+
+Team communication in the leaders absence.
