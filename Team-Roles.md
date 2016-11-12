@@ -1,4 +1,4 @@
-Team Lead:
+Team Lead
 ----------
 Define team roles, goals and benchmarks
 Identify and manage team members & resources
